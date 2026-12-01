@@ -2,7 +2,7 @@
 name = "forge-dsl"
 version = "2026.11.3"
 edition = "2024"
-rust-version = "1.100.0"
+rust-version = "1.100.1"
 description = "A unified software modeling DSL — architecture diagrams, documentation sites, and lint from a single file"
 license = "MIT"
 repository = "https://github.com/grahambrooks/forge"
