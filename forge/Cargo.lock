@@ -575,7 +575,7 @@ dependencies = [
 
 [[package]]
 name = "forge-dsl"
-version = "2026.11.3"
+version = "2026.12.3"
 dependencies = [
  "ab_glyph",
  "clap",
